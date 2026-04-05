@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <body>
+        <canvas id="stars"></canvas>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Potential Institute</title>
+
+<!-- Google Font -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+    #stars{
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+z-index: -1;
+background: black;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+color:rgb(249, 251, 252);
+background:rgb(240, 236, 236);
+overflow-x:hidden;
+}
+
+/* SPACE BACKGROUND */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa') no-repeat center/cover;
+z-index:-2;
+}
+
+/* overlay */
+body::after{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:rgba(17, 15, 15, 0.6);
+z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgb(255, 217, 0);
+position:sticky;
+top:0;
+}
+
+nav h1{
+color:#00f7ff;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px #00f7ff;}
+to{ text-shadow:0 0 30px #00f7ff;}
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li{
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:40px;
+animation:fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;}
+}
+
+/* SECTION */
+section{
+padding:50px 40px;
+}
+
+/* CARDS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:rgba(226, 201, 201, 0.2);
+}
+
+/* GALLERY */
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* FORM */
+form{
+display:grid;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#00f7ff;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:rgb(8, 7, 7);
+padding:30px;
+text-align:center;
+font-size:14px;
+}
+</style>
+</div>
+
+</head>
+
+<body>
+
+<nav>
+<h1>Potential Institute</h1>
+<ul>
+<li>Home</li>
+<li>Classes</li>
+<li>Blog</li>
+<li>Gallery</li>
+<li>Admission</li>
+</ul>
+</nav>
+
+<!-- HERO -->
+
+ 
+<div class="hero">
+<h2>Randeep Grewal</h2>
+<p>best Education teaching for Classes 6 to 12</p>
+</div>
+
+<!-- COURSES -->
+
+<section>
+<h2>Courses</h2>
+<div class="grid">
+
+<div class="card">NCERT Math Class 1 (New)</div>
+<div class="card">NCERT Math Class 2</div>
+<div class="card">NCERT Math Class 3</div>
+<div class="card">NCERT Math Class 4</div>
+<div class="card">NCERT Math Class 5</div>
+<div class="card">NCERT Math Class 6 (New)</div>
+<div class="card">NCERT Math Class 7</div>
+<div class="card">NCERT Math Class 8</div>
+<div class="card">NCERT Math Class 9</div>
+<div class="card">NCERT Math Class 10</div>
+<div class="card">NCERT Math Class 11</div>
+<div class="card">NCERT Math Class 12</div>
+
+</div>
+</section>
+
+<!-- BLOG -->
+
+<section>
+<h1>Blog</h1>
+<div></div>
+<p style="font-size:20px; line: height5.8;">
+ This way, you encourage your students to think deeply about the power of choices, the ripple effect of one decision, and how each person’s journey shapes the world.To make things easier, creating a school website blog as a guide can be helpful. This blog can give parents a clear roadmap of what to expect and provide them with the support and advice they need every step of the way. You can start by breaking down the big steps—things like researching colleges, filling out applications, and handling financial aid. Plus, give parents simple tips, like how to help their child narrow down school choices or how to stay on top of important deadlines to make everything feel more manageable. You can also add helpful resources, like links to scholarships, financial aid advice, I still remember all those evenings spent sitting at the kitchen table, struggling with homework. Whether it was tackling math problems that seemed impossible or trying to finish endless essays, homework has always been tough for both students and parents. As a teacher, you can help make it easier by sharing practical tips and strategies for parents on your school website blog. Start by offering advice on how to create a quiet, distraction-free space for homework. You can also suggest setting up a routine that works for each family.Student Growth & Success: Seeing students reach their potential, achieve academic goals, or succeed in life (e.g., career milestones). Lasting Impact: Knowing you played a role in shaping a student’s future and personal development. Overcoming Challenges: Witnessing a student who struggled finally succeed or become engaged, particularly in difficult circumstances. Building Connections: Developing strong relationships that encourage trust and a love for learning. Fostering Resilience: Teaching students to be, kind, and compassionate individuals. Remind parents to encourage short breaks to help kids stay focused and, most importantly, to celebrate the little wins, like completing a challenging task.and useful checklists, which can come in handy. Furthermore, include personal stories or anecdotes from other parents who’ve been through the process—hearing these experiences can make everything feel more real and less stressful.. Homework Success It’s a fun way to challenge their imaginations while also teaching valuable lessons in critical thinking, cause and effect, and the influence of key moments in history. Not just students, but parents have a lot to manage when it comes to preparing for college.</p>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+<h2>Gallery</h2>
+<div class="grid">
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+</div>
+</section>
+
+<!-- ADMISSION -->
+
+<section>
+<h2>Admission Form</h2>
+<form onsubmit="sendData(event)">
+<input type="text" placeholder="Student Name" required>
+<input type="text" placeholder="Class" required>
+<input type="number" placeholder="Age" required>
+<input type="text" placeholder="Parent Name" required>
+<input type="text" placeholder="Address" required>
+<input type="text" placeholder="Last Qualification">
+<input type="tel" placeholder="Mobile Number" required>
+<input type="email" placeholder="Email" required>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<footer>
+<p>© Potential Institute | Founder: Randeep Grewal</p>
+<p>Instagram | LinkedIn | Twitter | Facebook | YouTube | TikTok | Pinterest</p>
+<p>Privacy Policy | Contact Us | About Us</p>
+</footer>
+
+<script>
+function sendData(e){
+e.preventDefault();
+alert("Thank you! Welcome to Potential Institute");
+window.location.href="https://wa.me/919888665247";
+}
+</script>
+<script>
+const canvas = document.getElementById("stars");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let stars = [];
+
+for(let i=0; i<300; i++){
+stars.push({
+x: Math.random()*canvas.width,
+y: Math.random()*canvas.height,
+size: Math.random()*2,
+speed: Math.random()*1.5
+});
+}
+
+function animate(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle = "white";
+ctx.shadowBlur = 8;
+ctx.shadowColor = "white";
+
+stars.forEach(star=>{
+star.y += star.speed;
+
+if(star.y > canvas.height){
+star.y = 0;
+star.x = Math.random()*canvas.width;
+}
+
+ctx.beginPath();
+ctx.arc(star.x, star.y, star.size, 0, Math.PI*2);
+ctx.fill();
+});
+
+requestAnimationFrame(animate);
+}
+
+animate();
+
+/* responsive */
+window.addEventListener("resize", ()=>{
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+});
+</script>
+</body>
+</html>
